@@ -431,14 +431,15 @@
 
             const teacherPhone = "994559393603";
 
-            const rawMessage = 
-`Salam Aysu müəllimə! Fizika hazırlığı üçün qeydiyyatdan keçmək istəyirəm.
+            const lines = [
+                "Salam Aysu muellime! Fizika hazirligi ucun qeydiyyatdan kecmek isteyirem.",
+                "",
+                "- *Ad, Soyad:* " + name,
+                "- *Sinif:* " + grade,
+                "- *Format:* " + type
+            ];
 
-• *Ad, Soyad:* ${name}
-• *Sinif:* ${grade}
-• *Format:* ${type}`;
-
-            const whatsappUrl = `https://api.whatsapp.com/send?phone=${teacherPhone}&text=${encodeURIComponent(rawMessage)}`;
+            const whatsappUrl = "https://api.whatsapp.com/send?phone=" + teacherPhone + "&text=" + encodeURIComponent(lines.join("\n"));
             window.open(whatsappUrl, '_blank');
         });
     </script>
