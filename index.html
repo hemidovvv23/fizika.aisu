@@ -413,8 +413,7 @@
         </div>
     </div>
 
-    <script>
-        // Nömrə formatı rahatlığı funksiyası (gələcəkdə tel input əlavə edilərsə avtomatik formatlayır)
+   <script>
         function formatPhoneAZ(raw) {
             const digits = raw.replace(/\D/g, '');
             if (digits.length === 10 && digits.startsWith('0')) {
@@ -432,12 +431,14 @@
 
             const teacherPhone = "994559393603";
 
-            const message = `Salam Aysu müəllimə! Fizika hazırlığı üçün qeydiyyatdan keçmək istəyirəm.%0A%0A` +
-                            `👤 *Ad, Soyad:* ${encodeURIComponent(name)}%0A` +
-                            `📚 *Sinif:* ${encodeURIComponent(grade)}%0A` +
-                            `💻 *Format:* ${encodeURIComponent(type)}`;
+            const rawMessage = 
+`Salam Aysu müəllimə! Fizika hazırlığı üçün qeydiyyatdan keçmək istəyirəm.
 
-            const whatsappUrl = `https://wa.me/${teacherPhone}?text=${message}`;
+• *Ad, Soyad:* ${name}
+• *Sinif:* ${grade}
+• *Format:* ${type}`;
+
+            const whatsappUrl = `https://api.whatsapp.com/send?phone=${teacherPhone}&text=${encodeURIComponent(rawMessage)}`;
             window.open(whatsappUrl, '_blank');
         });
     </script>
