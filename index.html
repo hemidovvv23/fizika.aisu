@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aysu Mehtiyeva | Fizika Hazırlığı (7–11-ci siniflər)</title>
+    <meta name="description" content="7–11-ci siniflər üçün Fizika və Blok imtahanına hazırlıq. Onlayn və Əyani (Gəncə şəhəri) dərslər. Qeydiyyat açıqdır!">
+
+    <!-- WhatsApp / Telegram Link Paylaşım Şəkli (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aysu Mehtiyeva | Fizika Hazırlığı (7–11-ci siniflər)">
+    <meta property="og:description" content="Blok imtahanına sistemli hazırlıq. Onlayn və Əyani (Gəncə şəhəri). Qeydiyyat açıqdır!">
+    <meta property="og:image" content="https://i.ibb.co/rKFYNvtT/aysu-jpg.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://i.ibb.co/rKFYNvtT/aysu-jpg.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,7 +57,7 @@
             align-items: stretch;
         }
 
-        /* SOL TƏRƏF: Böyük Şəkil + Ad + Dərs Məlumatları */
+        /* SOL TƏRƏF: Böyük Şəkil + Ad + Instagram + Dərs Məlumatları */
         .left-panel {
             background: var(--card-white);
             border: 1px solid var(--border-pink);
@@ -67,13 +77,13 @@
         }
 
         .large-photo-box {
-            width: 220px;
-            height: 220px;
+            width: 215px;
+            height: 215px;
             border-radius: 28px;
             padding: 5px;
             background: linear-gradient(135deg, #ff80ab, #e91e63);
             box-shadow: 0 14px 30px rgba(233, 30, 99, 0.22);
-            margin-bottom: 14px;
+            margin-bottom: 12px;
             overflow: hidden;
         }
 
@@ -88,17 +98,44 @@
 
         .teacher-name {
             font-family: 'Caveat', cursive;
-            font-size: 2.3rem;
+            font-size: 2.35rem;
             color: var(--pink-primary);
             line-height: 1.05;
         }
 
+        .teacher-meta-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 4px;
+            margin-bottom: 14px;
+        }
+
         .teacher-edu {
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             color: var(--text-muted);
             font-weight: 600;
-            margin-top: 2px;
-            margin-bottom: 14px;
+        }
+
+        .insta-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 11px;
+            border-radius: 50px;
+            transition: transform 0.15s, opacity 0.2s;
+        }
+
+        .insta-link:hover {
+            transform: translateY(-1px);
+            opacity: 0.92;
         }
 
         .course-title-row {
@@ -130,9 +167,9 @@
             display: inline-block;
             background: var(--bg-pink-soft);
             color: var(--pink-dark);
-            font-size: 0.82rem;
+            font-size: 0.85rem;
             font-weight: 700;
-            padding: 6px 14px;
+            padding: 6px 16px;
             border-radius: 50px;
             margin-bottom: 16px;
         }
@@ -177,12 +214,12 @@
             color: var(--pink-dark);
         }
 
-        /* SAĞ TƏRƏF: Sürüşdürmədən Dərhal Qeydiyyat Forması */
+        /* SAĞ TƏRƏF: Sürətli Qeydiyyat Forması */
         .right-panel {
             background: var(--card-white);
             border: 1.5px solid rgba(233, 30, 99, 0.22);
             border-radius: 28px;
-            padding: 28px 26px;
+            padding: 32px 26px;
             box-shadow: 0 18px 45px rgba(233, 30, 99, 0.1);
             display: flex;
             flex-direction: column;
@@ -191,41 +228,41 @@
 
         .form-header {
             text-align: center;
-            margin-bottom: 18px;
+            margin-bottom: 22px;
         }
 
         .form-header h2 {
-            font-size: 1.55rem;
+            font-size: 1.65rem;
             font-weight: 800;
             color: var(--text-dark);
-            margin-bottom: 4px;
+            margin-bottom: 6px;
         }
 
         .form-header p {
-            font-size: 0.86rem;
+            font-size: 0.88rem;
             color: var(--text-muted);
         }
 
         .form-group {
-            margin-bottom: 13px;
+            margin-bottom: 16px;
         }
 
         .form-group label {
             display: block;
-            font-size: 0.83rem;
+            font-size: 0.86rem;
             font-weight: 700;
-            margin-bottom: 5px;
+            margin-bottom: 6px;
             color: var(--text-dark);
         }
 
         .form-control {
             width: 100%;
-            padding: 12px 14px;
+            padding: 14px 15px;
             background: var(--bg-pink-light);
             border: 1.5px solid rgba(233, 30, 99, 0.2);
             border-radius: 14px;
             color: var(--text-dark);
-            font-size: 0.94rem;
+            font-size: 0.96rem;
             font-weight: 500;
             outline: none;
             transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
@@ -242,16 +279,16 @@
             background: linear-gradient(135deg, #25D366, #1ebe5d);
             color: #ffffff;
             border: none;
-            padding: 15px;
+            padding: 16px;
             border-radius: 16px;
-            font-size: 1rem;
+            font-size: 1.02rem;
             font-weight: 800;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 10px;
-            margin-top: 10px;
+            margin-top: 12px;
             box-shadow: 0 10px 24px rgba(37, 211, 102, 0.32);
             transition: transform 0.15s, filter 0.2s;
         }
@@ -300,14 +337,22 @@
                 </div>
 
                 <div class="teacher-name">Aysu Mehtiyeva</div>
-                <div class="teacher-edu">🎓 Bakalavr — GDU</div>
+                <div class="teacher-meta-row">
+                    <span class="teacher-edu">🎓 Bakalavr — GDU</span>
+                    <a href="https://instagram.com/fizika.aisu" target="_blank" rel="noopener" class="insta-link">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                        @fizika.aisu
+                    </a>
+                </div>
 
                 <div class="course-title-row">
                     <span class="subject-title">FİZİKA</span>
                     <span class="grade-badge">7–11-ci siniflər</span>
                 </div>
 
-                <div class="new-group-pill">🌸 Yeni qrupumuz 1 dekabrdan başlayır!</div>
+                <div class="new-group-pill">🌸 Qeydiyyat açıqdır!</div>
 
                 <ul class="features-compact">
                     <li><span class="check-dot">✓</span> Sıfırdan ətraflı izah</li>
@@ -358,11 +403,6 @@
                     </select>
                 </div>
 
-                <div class="form-group">
-                    <label for="studentPhone">Əlaqə nömrəsi (WhatsApp) *</label>
-                    <input type="tel" id="studentPhone" class="form-control" placeholder="Məs: 050 123 45 67" required>
-                </div>
-
                 <button type="submit" class="btn-whatsapp">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
@@ -374,21 +414,28 @@
     </div>
 
     <script>
+        // Nömrə formatı rahatlığı funksiyası (gələcəkdə tel input əlavə edilərsə avtomatik formatlayır)
+        function formatPhoneAZ(raw) {
+            const digits = raw.replace(/\D/g, '');
+            if (digits.length === 10 && digits.startsWith('0')) {
+                return `${digits.slice(0,3)} ${digits.slice(3,6)} ${digits.slice(6,8)} ${digits.slice(8,10)}`;
+            }
+            return raw.trim();
+        }
+
         document.getElementById('wpForm').addEventListener('submit', function(e) {
             e.preventDefault();
 
             const name = document.getElementById('studentName').value.trim();
             const grade = document.getElementById('studentGrade').value;
             const type = document.getElementById('lessonType').value;
-            const phone = document.getElementById('studentPhone').value.trim();
 
             const teacherPhone = "994559393603";
 
             const message = `Salam Aysu müəllimə! Fizika hazırlığı üçün qeydiyyatdan keçmək istəyirəm.%0A%0A` +
                             `👤 *Ad, Soyad:* ${encodeURIComponent(name)}%0A` +
                             `📚 *Sinif:* ${encodeURIComponent(grade)}%0A` +
-                            `💻 *Format:* ${encodeURIComponent(type)}%0A` +
-                            `📞 *Əlaqə nömrəsi:* ${encodeURIComponent(phone)}`;
+                            `💻 *Format:* ${encodeURIComponent(type)}`;
 
             const whatsappUrl = `https://wa.me/${teacherPhone}?text=${message}`;
             window.open(whatsappUrl, '_blank');
